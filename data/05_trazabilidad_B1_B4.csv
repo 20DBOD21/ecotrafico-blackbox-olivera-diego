@@ -1,0 +1,9 @@
+﻿Necesidad,Caso_de_uso,Flujos_contexto,MoE,Justificacion_o_brecha
+NEED-01,UC-01; UC-06; UC-07,FL-01; FL-03; FL-04,MOE-02; MOE-04; MOE-05,Integración de información ambiental y vehicular por zona y periodo; calidad y uso para gestión.
+NEED-02,UC-02; UC-08,FL-01; FL-02; FL-03,MOE-01; MOE-04,Aviso oportuno ante umbrales; condición crítica compuesta con criterio ambiental pendiente (ASV-01).
+NEED-03,UC-03,FL-03; FL-04,MOE-04; MOE-05; MOE-06,Consulta de históricos y tendencias para análisis.
+NEED-04,UC-04,FL-05,MOE-02; MOE-05,Información pública comprensible y pertinente; política de publicación pendiente (ASV-04).
+NEED-05,UC-05,FL-06; FL-07,MOE-03; MOE-04,Continuidad y sincronización tras interrupción; unidad de 50 lecturas pendiente (ASV-02).
+NEED-06,UC-06,FL-03; FL-07,MOE-04; MOE-06,Estado y calidad de datos para evitar interpretaciones erróneas; reglas pendientes (ASV-05).
+NEED-07,UC-01; UC-03; UC-07; UC-08,FL-01; FL-03; FL-04,MOE-04; MOE-05,Comparación de zonas e identificación de focos críticos para gestión.
+NEED-08,UC-05; UC-06,FL-06; FL-07; FL-08,MOE-03; MOE-06,Preparación futura con datos estructurados/sincronizados; no implica IA en primera fase.

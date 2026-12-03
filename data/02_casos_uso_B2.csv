@@ -1,0 +1,9 @@
+﻿ID,Actor_principal,Caso_de_uso,Objetivo,Necesidades_relacionadas,Estado
+UC-01,Analista / Operador,Consultar condiciones integradas de una intersección,Revisar variables ambientales y flujo vehicular integrados por zona y periodo.,NEED-01; NEED-07,Ejemplo completo
+UC-02,Operador,Gestionar alerta por superación de umbral ambiental,Recibir y consultar una alerta local cuando una medición válida supera un umbral definido.,NEED-02,Ejemplo completo
+UC-03,Analista,Consultar históricos y tendencias,Analizar y comparar registros históricos por zona periodo y variable para identificar tendencias.,NEED-03; NEED-07,Escenario completo
+UC-04,Ciudadano/conductor,Consultar información pública de condiciones ambientales y de tránsito,Acceder a información pública comprensible y pertinente sobre el entorno vial.,NEED-04,Escenario completo; política pendiente (ASV-04)
+UC-05,Personal técnico,Gestionar continuidad y sincronización ante pérdida de conectividad,Verificar conservación temporal de datos durante la interrupción y su sincronización al restablecer conectividad.,NEED-05; NEED-08,Escenario completo
+UC-06,Administrador autorizado,Revisar calidad y estado de la información,Identificar registros válidos incompletos inválidos atrasados o no disponibles.,NEED-06; NEED-01,Escenario completo
+UC-07,Gerencia,Consultar indicadores agregados para gestión,Consultar indicadores agregados por zona y periodo para apoyar decisiones de movilidad y ambiente.,NEED-07; NEED-01,Opcional; justificado
+UC-08,Operador / Gerencia,Gestionar condición crítica por congestión y calidad del aire,Identificar y consultar una condición crítica cuando coinciden congestión alta y criterio ambiental aplicable.,NEED-02; NEED-07,Escenario completo; criterio ambiental pendiente (ASV-01)
